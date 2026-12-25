@@ -1,0 +1,273 @@
+﻿fecha,anio,mes,producto_id,producto,unidad,precio_usd,de_donde_sale,valores_distintos_entre_boletines
+2024-06,2024,6,arroz_cascara_grano_corto,"Arroz en cáscara, grano corto",saca de 200 libras,34.26,boletin_del_anio_siguiente,no
+2024-07,2024,7,arroz_cascara_grano_corto,"Arroz en cáscara, grano corto",saca de 200 libras,33.85,boletin_del_anio_siguiente,no
+2024-08,2024,8,arroz_cascara_grano_corto,"Arroz en cáscara, grano corto",saca de 200 libras,29.7,boletin_del_anio_siguiente,no
+2024-09,2024,9,arroz_cascara_grano_corto,"Arroz en cáscara, grano corto",saca de 200 libras,30.12,boletin_del_anio_siguiente,no
+2024-10,2024,10,arroz_cascara_grano_corto,"Arroz en cáscara, grano corto",saca de 200 libras,28.59,boletin_del_anio_siguiente,no
+2024-11,2024,11,arroz_cascara_grano_corto,"Arroz en cáscara, grano corto",saca de 200 libras,29.67,boletin_del_anio_siguiente,no
+2024-12,2024,12,arroz_cascara_grano_corto,"Arroz en cáscara, grano corto",saca de 200 libras,29.19,boletin_del_anio_siguiente,no
+2025-05,2025,5,arroz_cascara_grano_corto,"Arroz en cáscara, grano corto",saca de 200 libras,23.71,boletin_del_mes_siguiente,no
+2025-06,2025,6,arroz_cascara_grano_corto,"Arroz en cáscara, grano corto",saca de 200 libras,27.88,boletin_del_mes,no
+2025-07,2025,7,arroz_cascara_grano_corto,"Arroz en cáscara, grano corto",saca de 200 libras,21.88,boletin_del_mes,no
+2025-08,2025,8,arroz_cascara_grano_corto,"Arroz en cáscara, grano corto",saca de 200 libras,25.72,boletin_del_mes,no
+2025-09,2025,9,arroz_cascara_grano_corto,"Arroz en cáscara, grano corto",saca de 200 libras,26.19,boletin_del_mes,no
+2025-10,2025,10,arroz_cascara_grano_corto,"Arroz en cáscara, grano corto",saca de 200 libras,24.67,boletin_del_mes,no
+2025-11,2025,11,arroz_cascara_grano_corto,"Arroz en cáscara, grano corto",saca de 200 libras,23.88,boletin_del_mes,no
+2025-12,2025,12,arroz_cascara_grano_corto,"Arroz en cáscara, grano corto",saca de 200 libras,23.36,boletin_del_mes,no
+2024-06,2024,6,arroz_cascara_grano_largo,"Arroz en cáscara, grano largo",saca de 200 libras,37.48,boletin_del_anio_siguiente,no
+2024-07,2024,7,arroz_cascara_grano_largo,"Arroz en cáscara, grano largo",saca de 200 libras,35.79,boletin_del_anio_siguiente,no
+2024-08,2024,8,arroz_cascara_grano_largo,"Arroz en cáscara, grano largo",saca de 200 libras,29.8,boletin_del_anio_siguiente,no
+2024-09,2024,9,arroz_cascara_grano_largo,"Arroz en cáscara, grano largo",saca de 200 libras,30.63,boletin_del_anio_siguiente,no
+2024-10,2024,10,arroz_cascara_grano_largo,"Arroz en cáscara, grano largo",saca de 200 libras,29.83,boletin_del_anio_siguiente,no
+2024-11,2024,11,arroz_cascara_grano_largo,"Arroz en cáscara, grano largo",saca de 200 libras,31.15,boletin_del_anio_siguiente,no
+2024-12,2024,12,arroz_cascara_grano_largo,"Arroz en cáscara, grano largo",saca de 200 libras,31.96,boletin_del_anio_siguiente,no
+2025-05,2025,5,arroz_cascara_grano_largo,"Arroz en cáscara, grano largo",saca de 200 libras,27.64,boletin_del_mes_siguiente,no
+2025-06,2025,6,arroz_cascara_grano_largo,"Arroz en cáscara, grano largo",saca de 200 libras,28.62,boletin_del_mes,no
+2025-07,2025,7,arroz_cascara_grano_largo,"Arroz en cáscara, grano largo",saca de 200 libras,28.02,boletin_del_mes,no
+2025-08,2025,8,arroz_cascara_grano_largo,"Arroz en cáscara, grano largo",saca de 200 libras,28.2,boletin_del_mes,no
+2025-09,2025,9,arroz_cascara_grano_largo,"Arroz en cáscara, grano largo",saca de 200 libras,28.36,boletin_del_mes,no
+2025-10,2025,10,arroz_cascara_grano_largo,"Arroz en cáscara, grano largo",saca de 200 libras,25.65,boletin_del_mes,no
+2025-11,2025,11,arroz_cascara_grano_largo,"Arroz en cáscara, grano largo",saca de 200 libras,25.38,boletin_del_mes,no
+2025-12,2025,12,arroz_cascara_grano_largo,"Arroz en cáscara, grano largo",saca de 200 libras,25.02,boletin_del_mes,no
+2018-01,2018,1,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,27.8,boletin_del_anio_siguiente,no
+2018-02,2018,2,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,26.95,boletin_del_anio_siguiente,no
+2018-03,2018,3,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,28.08,boletin_del_anio_siguiente,no
+2018-04,2018,4,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,28.01,boletin_del_anio_siguiente,no
+2018-12,2018,12,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,24.69,boletin_del_mes_siguiente,no
+2019-01,2019,1,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,23.99,boletin_del_mes,no
+2019-02,2019,2,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,24.09,boletin_del_mes,no
+2019-03,2019,3,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,27.1,boletin_del_mes,no
+2019-04,2019,4,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,28.11,boletin_del_mes,no
+2019-06,2019,6,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,31.55,boletin_del_anio_siguiente,no
+2019-07,2019,7,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,32.33,boletin_del_anio_siguiente,no
+2019-08,2019,8,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,32.54,boletin_del_anio_siguiente,no
+2019-09,2019,9,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,32.46,boletin_del_anio_siguiente,no
+2019-10,2019,10,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,30.49,boletin_del_anio_siguiente,no
+2019-11,2019,11,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,29.81,boletin_del_anio_siguiente,no
+2019-12,2019,12,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,29.55,boletin_del_anio_siguiente,no
+2020-01,2020,1,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,29.53,boletin_del_anio_siguiente,no
+2020-02,2020,2,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,33.52,boletin_del_mes_siguiente,no
+2020-03,2020,3,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,34.97,boletin_del_mes,no
+2020-04,2020,4,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,36.47,boletin_del_anio_siguiente,no
+2020-05,2020,5,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,36.54,boletin_del_mes_siguiente,no
+2020-06,2020,6,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,37.67,boletin_del_mes,no
+2020-07,2020,7,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,37.58,boletin_del_mes,no
+2020-08,2020,8,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,33.87,boletin_del_mes,no
+2020-09,2020,9,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,29.1,boletin_del_mes,no
+2020-10,2020,10,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,28.18,boletin_del_mes,no
+2020-11,2020,11,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,27.93,boletin_del_mes,no
+2020-12,2020,12,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,26.74,boletin_del_mes,no
+2021-01,2021,1,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,25.1,boletin_del_mes,no
+2021-02,2021,2,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,25.19,boletin_del_mes,no
+2021-03,2021,3,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,27.34,boletin_del_mes,no
+2021-04,2021,4,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,24.03,boletin_del_mes,no
+2021-05,2021,5,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,23.48,boletin_del_mes,no
+2021-07,2021,7,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,23.47,boletin_del_mes_siguiente,no
+2021-08,2021,8,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,24.75,boletin_del_mes,no
+2021-09,2021,9,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,22.37,boletin_del_mes,no
+2021-10,2021,10,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,20.75,boletin_del_mes,no
+2021-11,2021,11,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,20.92,boletin_del_mes,si
+2021-12,2021,12,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,22.61,boletin_del_mes,no
+2022-02,2022,2,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,26.31,boletin_del_anio_siguiente,no
+2022-03,2022,3,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,30.29,boletin_del_anio_siguiente,no
+2022-04,2022,4,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,29.7,boletin_del_anio_siguiente,no
+2022-05,2022,5,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,30.97,boletin_del_anio_siguiente,no
+2022-06,2022,6,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,31.92,boletin_del_anio_siguiente,no
+2022-07,2022,7,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,32.51,boletin_del_anio_siguiente,no
+2022-08,2022,8,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,33.03,boletin_del_anio_siguiente,no
+2022-09,2022,9,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,28.97,boletin_del_anio_siguiente,no
+2022-10,2022,10,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,29.46,boletin_del_mes_siguiente,no
+2022-11,2022,11,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,31.61,boletin_del_mes,no
+2022-12,2022,12,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,31.77,boletin_del_anio_siguiente,no
+2023-01,2023,1,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,32.93,boletin_del_mes_siguiente,no
+2023-02,2023,2,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,33.5,boletin_del_mes,no
+2023-03,2023,3,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,34.95,boletin_del_mes,no
+2023-04,2023,4,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,35.1,boletin_del_mes,no
+2023-05,2023,5,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,33.51,boletin_del_mes,no
+2023-06,2023,6,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,41.06,boletin_del_mes,no
+2023-07,2023,7,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,46.11,boletin_del_mes,no
+2023-08,2023,8,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,48.06,boletin_del_mes,no
+2023-09,2023,9,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,47.74,boletin_del_mes,no
+2023-10,2023,10,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,43.9,boletin_del_mes,no
+2023-11,2023,11,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,45.89,boletin_del_mes,no
+2023-12,2023,12,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,42.37,boletin_del_mes,no
+2024-01,2024,1,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,50.59,boletin_del_mes,no
+2024-02,2024,2,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,50.89,boletin_del_mes,no
+2024-03,2024,3,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,50.33,boletin_del_mes,no
+2024-04,2024,4,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,42.15,boletin_del_mes,no
+2024-05,2024,5,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,39.49,boletin_del_mes,no
+2024-06,2024,6,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,39.33,boletin_del_mes,no
+2024-07,2024,7,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,35.83,boletin_del_mes,no
+2024-08,2024,8,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,30.46,boletin_del_mes,no
+2024-09,2024,9,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,31.78,boletin_del_mes,no
+2024-10,2024,10,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,31.11,boletin_del_mes,no
+2024-11,2024,11,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,30.58,boletin_del_mes,no
+2024-12,2024,12,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,33.53,boletin_del_mes,no
+2025-01,2025,1,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,29.56,boletin_del_mes,no
+2025-02,2025,2,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,28.58,boletin_del_mes,no
+2025-03,2025,3,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,33.7,boletin_del_mes,si
+2025-04,2025,4,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,25.54,boletin_del_mes,no
+2025-05,2025,5,arroz_cascara_saca200lb,Arroz en cáscara,saca de 200 libras,25.17,boletin_del_mes,no
+2018-01,2018,1,maiz_duro_seco_qq,Maíz duro seco,quintal,14.17,boletin_del_anio_siguiente,no
+2018-02,2018,2,maiz_duro_seco_qq,Maíz duro seco,quintal,14.9,boletin_del_anio_siguiente,no
+2018-03,2018,3,maiz_duro_seco_qq,Maíz duro seco,quintal,15.76,boletin_del_anio_siguiente,no
+2018-12,2018,12,maiz_duro_seco_qq,Maíz duro seco,quintal,13.62,boletin_del_mes_siguiente,no
+2019-01,2019,1,maiz_duro_seco_qq,Maíz duro seco,quintal,17.71,boletin_del_mes,no
+2019-02,2019,2,maiz_duro_seco_qq,Maíz duro seco,quintal,18.12,boletin_del_mes,no
+2019-04,2019,4,maiz_duro_seco_qq,Maíz duro seco,quintal,13.07,boletin_del_mes,no
+2019-06,2019,6,maiz_duro_seco_qq,Maíz duro seco,quintal,13.93,boletin_del_anio_siguiente,no
+2019-07,2019,7,maiz_duro_seco_qq,Maíz duro seco,quintal,13.88,boletin_del_anio_siguiente,no
+2019-08,2019,8,maiz_duro_seco_qq,Maíz duro seco,quintal,14.19,boletin_del_anio_siguiente,no
+2019-09,2019,9,maiz_duro_seco_qq,Maíz duro seco,quintal,13.77,boletin_del_anio_siguiente,no
+2019-10,2019,10,maiz_duro_seco_qq,Maíz duro seco,quintal,14.04,boletin_del_anio_siguiente,no
+2019-11,2019,11,maiz_duro_seco_qq,Maíz duro seco,quintal,14.68,boletin_del_anio_siguiente,no
+2019-12,2019,12,maiz_duro_seco_qq,Maíz duro seco,quintal,15.12,boletin_del_anio_siguiente,no
+2020-01,2020,1,maiz_duro_seco_qq,Maíz duro seco,quintal,17.43,boletin_del_anio_siguiente,no
+2020-02,2020,2,maiz_duro_seco_qq,Maíz duro seco,quintal,18.67,boletin_del_mes_siguiente,no
+2020-04,2020,4,maiz_duro_seco_qq,Maíz duro seco,quintal,13.35,boletin_del_anio_siguiente,no
+2020-05,2020,5,maiz_duro_seco_qq,Maíz duro seco,quintal,12.9,boletin_del_mes_siguiente,no
+2020-06,2020,6,maiz_duro_seco_qq,Maíz duro seco,quintal,13.41,boletin_del_mes,no
+2020-07,2020,7,maiz_duro_seco_qq,Maíz duro seco,quintal,13.88,boletin_del_mes,no
+2020-08,2020,8,maiz_duro_seco_qq,Maíz duro seco,quintal,14.26,boletin_del_mes,no
+2020-09,2020,9,maiz_duro_seco_qq,Maíz duro seco,quintal,14.42,boletin_del_mes,no
+2020-10,2020,10,maiz_duro_seco_qq,Maíz duro seco,quintal,14.66,boletin_del_mes,no
+2020-11,2020,11,maiz_duro_seco_qq,Maíz duro seco,quintal,14.77,boletin_del_mes,no
+2020-12,2020,12,maiz_duro_seco_qq,Maíz duro seco,quintal,15.45,boletin_del_mes,no
+2021-01,2021,1,maiz_duro_seco_qq,Maíz duro seco,quintal,17.26,boletin_del_mes,no
+2021-04,2021,4,maiz_duro_seco_qq,Maíz duro seco,quintal,13.64,boletin_del_mes,no
+2021-05,2021,5,maiz_duro_seco_qq,Maíz duro seco,quintal,13.97,boletin_del_mes,no
+2021-07,2021,7,maiz_duro_seco_qq,Maíz duro seco,quintal,15.31,boletin_del_mes_siguiente,no
+2021-08,2021,8,maiz_duro_seco_qq,Maíz duro seco,quintal,14.91,boletin_del_mes,no
+2021-09,2021,9,maiz_duro_seco_qq,Maíz duro seco,quintal,15.48,boletin_del_mes,no
+2021-10,2021,10,maiz_duro_seco_qq,Maíz duro seco,quintal,15.21,boletin_del_mes,no
+2021-11,2021,11,maiz_duro_seco_qq,Maíz duro seco,quintal,16.31,boletin_del_mes,si
+2021-12,2021,12,maiz_duro_seco_qq,Maíz duro seco,quintal,15.92,boletin_del_mes,no
+2022-03,2022,3,maiz_duro_seco_qq,Maíz duro seco,quintal,18.29,boletin_del_anio_siguiente,no
+2022-04,2022,4,maiz_duro_seco_qq,Maíz duro seco,quintal,18.2,boletin_del_anio_siguiente,no
+2022-05,2022,5,maiz_duro_seco_qq,Maíz duro seco,quintal,20.38,boletin_del_anio_siguiente,no
+2022-06,2022,6,maiz_duro_seco_qq,Maíz duro seco,quintal,20.77,boletin_del_anio_siguiente,no
+2022-07,2022,7,maiz_duro_seco_qq,Maíz duro seco,quintal,20.05,boletin_del_anio_siguiente,no
+2022-08,2022,8,maiz_duro_seco_qq,Maíz duro seco,quintal,18.81,boletin_del_anio_siguiente,no
+2022-09,2022,9,maiz_duro_seco_qq,Maíz duro seco,quintal,18.55,boletin_del_anio_siguiente,no
+2022-10,2022,10,maiz_duro_seco_qq,Maíz duro seco,quintal,17.1,boletin_del_mes_siguiente,no
+2022-11,2022,11,maiz_duro_seco_qq,Maíz duro seco,quintal,17.45,boletin_del_mes,no
+2022-12,2022,12,maiz_duro_seco_qq,Maíz duro seco,quintal,17.52,boletin_del_anio_siguiente,no
+2023-01,2023,1,maiz_duro_seco_qq,Maíz duro seco,quintal,19.25,boletin_del_mes_siguiente,no
+2023-02,2023,2,maiz_duro_seco_qq,Maíz duro seco,quintal,20.0,boletin_del_mes,no
+2023-03,2023,3,maiz_duro_seco_qq,Maíz duro seco,quintal,19.12,boletin_del_mes,no
+2023-04,2023,4,maiz_duro_seco_qq,Maíz duro seco,quintal,17.72,boletin_del_mes,no
+2023-05,2023,5,maiz_duro_seco_qq,Maíz duro seco,quintal,15.5,boletin_del_mes,no
+2023-06,2023,6,maiz_duro_seco_qq,Maíz duro seco,quintal,15.05,boletin_del_mes,no
+2023-07,2023,7,maiz_duro_seco_qq,Maíz duro seco,quintal,14.51,boletin_del_mes,no
+2023-08,2023,8,maiz_duro_seco_qq,Maíz duro seco,quintal,13.62,boletin_del_mes,no
+2023-09,2023,9,maiz_duro_seco_qq,Maíz duro seco,quintal,13.14,boletin_del_mes,no
+2023-10,2023,10,maiz_duro_seco_qq,Maíz duro seco,quintal,12.51,boletin_del_mes,no
+2023-11,2023,11,maiz_duro_seco_qq,Maíz duro seco,quintal,12.58,boletin_del_mes,no
+2023-12,2023,12,maiz_duro_seco_qq,Maíz duro seco,quintal,13.39,boletin_del_mes,no
+2024-03,2024,3,maiz_duro_seco_qq,Maíz duro seco,quintal,18.52,boletin_del_mes,no
+2024-04,2024,4,maiz_duro_seco_qq,Maíz duro seco,quintal,17.87,boletin_del_mes,no
+2024-05,2024,5,maiz_duro_seco_qq,Maíz duro seco,quintal,15.77,boletin_del_mes,no
+2024-06,2024,6,maiz_duro_seco_qq,Maíz duro seco,quintal,14.68,boletin_del_mes,si
+2024-07,2024,7,maiz_duro_seco_qq,Maíz duro seco,quintal,16.59,boletin_del_mes,no
+2024-08,2024,8,maiz_duro_seco_qq,Maíz duro seco,quintal,17.65,boletin_del_mes,si
+2024-09,2024,9,maiz_duro_seco_qq,Maíz duro seco,quintal,16.69,boletin_del_mes,si
+2024-10,2024,10,maiz_duro_seco_qq,Maíz duro seco,quintal,16.47,boletin_del_mes,si
+2024-11,2024,11,maiz_duro_seco_qq,Maíz duro seco,quintal,15.88,boletin_del_mes,si
+2024-12,2024,12,maiz_duro_seco_qq,Maíz duro seco,quintal,17.95,boletin_del_mes,si
+2025-02,2025,2,maiz_duro_seco_qq,Maíz duro seco,quintal,20.89,boletin_del_mes,no
+2025-03,2025,3,maiz_duro_seco_qq,Maíz duro seco,quintal,17.28,boletin_del_mes,no
+2025-04,2025,4,maiz_duro_seco_qq,Maíz duro seco,quintal,14.47,boletin_del_mes,no
+2025-05,2025,5,maiz_duro_seco_qq,Maíz duro seco,quintal,13.1,boletin_del_mes,no
+2025-06,2025,6,maiz_duro_seco_qq,Maíz duro seco,quintal,13.18,boletin_del_mes,no
+2025-07,2025,7,maiz_duro_seco_qq,Maíz duro seco,quintal,14.92,boletin_del_mes,no
+2025-08,2025,8,maiz_duro_seco_qq,Maíz duro seco,quintal,15.76,boletin_del_mes,no
+2025-09,2025,9,maiz_duro_seco_qq,Maíz duro seco,quintal,14.54,boletin_del_mes,no
+2025-10,2025,10,maiz_duro_seco_qq,Maíz duro seco,quintal,13.12,boletin_del_mes,no
+2025-11,2025,11,maiz_duro_seco_qq,Maíz duro seco,quintal,11.91,boletin_del_mes,no
+2025-12,2025,12,maiz_duro_seco_qq,Maíz duro seco,quintal,12.75,boletin_del_mes,no
+2018-01,2018,1,papa_superchola_qq,Papa superchola,quintal,14.0,boletin_del_anio_siguiente,no
+2018-02,2018,2,papa_superchola_qq,Papa superchola,quintal,11.36,boletin_del_anio_siguiente,no
+2018-03,2018,3,papa_superchola_qq,Papa superchola,quintal,10.54,boletin_del_anio_siguiente,no
+2018-04,2018,4,papa_superchola_qq,Papa superchola,quintal,9.98,boletin_del_anio_siguiente,no
+2018-12,2018,12,papa_superchola_qq,Papa superchola,quintal,16.98,boletin_del_mes_siguiente,no
+2019-01,2019,1,papa_superchola_qq,Papa superchola,quintal,17.88,boletin_del_mes,no
+2019-02,2019,2,papa_superchola_qq,Papa superchola,quintal,14.24,boletin_del_mes,no
+2019-03,2019,3,papa_superchola_qq,Papa superchola,quintal,12.89,boletin_del_mes,no
+2019-04,2019,4,papa_superchola_qq,Papa superchola,quintal,14.45,boletin_del_mes,no
+2019-06,2019,6,papa_superchola_qq,Papa superchola,quintal,19.17,boletin_del_anio_siguiente,no
+2019-07,2019,7,papa_superchola_qq,Papa superchola,quintal,17.42,boletin_del_anio_siguiente,no
+2019-08,2019,8,papa_superchola_qq,Papa superchola,quintal,17.29,boletin_del_anio_siguiente,no
+2019-09,2019,9,papa_superchola_qq,Papa superchola,quintal,20.6,boletin_del_anio_siguiente,no
+2019-10,2019,10,papa_superchola_qq,Papa superchola,quintal,21.7,boletin_del_anio_siguiente,no
+2019-11,2019,11,papa_superchola_qq,Papa superchola,quintal,16.83,boletin_del_anio_siguiente,no
+2019-12,2019,12,papa_superchola_qq,Papa superchola,quintal,13.69,boletin_del_anio_siguiente,no
+2020-01,2020,1,papa_superchola_qq,Papa superchola,quintal,12.4,boletin_del_anio_siguiente,no
+2020-02,2020,2,papa_superchola_qq,Papa superchola,quintal,10.52,boletin_del_mes_siguiente,no
+2020-03,2020,3,papa_superchola_qq,Papa superchola,quintal,12.41,boletin_del_mes,no
+2020-04,2020,4,papa_superchola_qq,Papa superchola,quintal,12.07,boletin_del_anio_siguiente,no
+2020-05,2020,5,papa_superchola_qq,Papa superchola,quintal,10.94,boletin_del_mes_siguiente,no
+2020-06,2020,6,papa_superchola_qq,Papa superchola,quintal,11.65,boletin_del_mes,no
+2020-07,2020,7,papa_superchola_qq,Papa superchola,quintal,11.37,boletin_del_mes,no
+2020-08,2020,8,papa_superchola_qq,Papa superchola,quintal,10.83,boletin_del_mes,no
+2020-09,2020,9,papa_superchola_qq,Papa superchola,quintal,9.46,boletin_del_mes,no
+2020-10,2020,10,papa_superchola_qq,Papa superchola,quintal,8.49,boletin_del_mes,no
+2020-11,2020,11,papa_superchola_qq,Papa superchola,quintal,8.37,boletin_del_mes,no
+2020-12,2020,12,papa_superchola_qq,Papa superchola,quintal,8.64,boletin_del_mes,no
+2021-01,2021,1,papa_superchola_qq,Papa superchola,quintal,12.64,boletin_del_mes,no
+2021-02,2021,2,papa_superchola_qq,Papa superchola,quintal,16.96,boletin_del_mes,no
+2021-03,2021,3,papa_superchola_qq,Papa superchola,quintal,17.56,boletin_del_mes,no
+2021-04,2021,4,papa_superchola_qq,Papa superchola,quintal,15.47,boletin_del_mes,no
+2021-05,2021,5,papa_superchola_qq,Papa superchola,quintal,15.07,boletin_del_mes,no
+2021-07,2021,7,papa_superchola_qq,Papa superchola,quintal,17.77,boletin_del_mes_siguiente,no
+2021-08,2021,8,papa_superchola_qq,Papa superchola,quintal,15.5,boletin_del_mes,no
+2021-09,2021,9,papa_superchola_qq,Papa superchola,quintal,15.16,boletin_del_mes,no
+2021-10,2021,10,papa_superchola_qq,Papa superchola,quintal,17.35,boletin_del_mes,no
+2021-11,2021,11,papa_superchola_qq,Papa superchola,quintal,22.22,boletin_del_mes,si
+2021-12,2021,12,papa_superchola_qq,Papa superchola,quintal,24.75,boletin_del_mes,no
+2022-02,2022,2,papa_superchola_qq,Papa superchola,quintal,23.89,boletin_del_anio_siguiente,no
+2022-03,2022,3,papa_superchola_qq,Papa superchola,quintal,25.02,boletin_del_anio_siguiente,no
+2022-04,2022,4,papa_superchola_qq,Papa superchola,quintal,25.08,boletin_del_anio_siguiente,no
+2022-05,2022,5,papa_superchola_qq,Papa superchola,quintal,18.0,boletin_del_anio_siguiente,no
+2022-06,2022,6,papa_superchola_qq,Papa superchola,quintal,18.43,boletin_del_anio_siguiente,no
+2022-07,2022,7,papa_superchola_qq,Papa superchola,quintal,13.64,boletin_del_anio_siguiente,no
+2022-08,2022,8,papa_superchola_qq,Papa superchola,quintal,10.54,boletin_del_anio_siguiente,no
+2022-09,2022,9,papa_superchola_qq,Papa superchola,quintal,12.85,boletin_del_anio_siguiente,no
+2022-10,2022,10,papa_superchola_qq,Papa superchola,quintal,15.29,boletin_del_mes_siguiente,no
+2022-11,2022,11,papa_superchola_qq,Papa superchola,quintal,16.21,boletin_del_mes,no
+2022-12,2022,12,papa_superchola_qq,Papa superchola,quintal,17.01,boletin_del_anio_siguiente,no
+2023-01,2023,1,papa_superchola_qq,Papa superchola,quintal,18.19,boletin_del_mes_siguiente,no
+2023-02,2023,2,papa_superchola_qq,Papa superchola,quintal,16.24,boletin_del_mes,no
+2023-03,2023,3,papa_superchola_qq,Papa superchola,quintal,12.92,boletin_del_mes,no
+2023-04,2023,4,papa_superchola_qq,Papa superchola,quintal,11.15,boletin_del_mes,no
+2023-05,2023,5,papa_superchola_qq,Papa superchola,quintal,10.3,boletin_del_mes,no
+2023-06,2023,6,papa_superchola_qq,Papa superchola,quintal,11.0,boletin_del_mes,no
+2023-07,2023,7,papa_superchola_qq,Papa superchola,quintal,12.48,boletin_del_mes,no
+2023-08,2023,8,papa_superchola_qq,Papa superchola,quintal,15.77,boletin_del_mes,no
+2023-09,2023,9,papa_superchola_qq,Papa superchola,quintal,18.72,boletin_del_mes,no
+2023-10,2023,10,papa_superchola_qq,Papa superchola,quintal,25.19,boletin_del_mes,no
+2023-11,2023,11,papa_superchola_qq,Papa superchola,quintal,29.08,boletin_del_mes,no
+2023-12,2023,12,papa_superchola_qq,Papa superchola,quintal,31.78,boletin_del_mes,no
+2024-01,2024,1,papa_superchola_qq,Papa superchola,quintal,25.4,boletin_del_mes,no
+2024-02,2024,2,papa_superchola_qq,Papa superchola,quintal,20.53,boletin_del_mes,no
+2024-03,2024,3,papa_superchola_qq,Papa superchola,quintal,20.36,boletin_del_mes,no
+2024-04,2024,4,papa_superchola_qq,Papa superchola,quintal,19.71,boletin_del_mes,no
+2024-05,2024,5,papa_superchola_qq,Papa superchola,quintal,22.27,boletin_del_mes,no
+2024-06,2024,6,papa_superchola_qq,Papa superchola,quintal,22.7,boletin_del_mes,si
+2024-07,2024,7,papa_superchola_qq,Papa superchola,quintal,28.9,boletin_del_mes,si
+2024-08,2024,8,papa_superchola_qq,Papa superchola,quintal,28.46,boletin_del_mes,si
+2024-09,2024,9,papa_superchola_qq,Papa superchola,quintal,30.57,boletin_del_mes,si
+2024-10,2024,10,papa_superchola_qq,Papa superchola,quintal,30.79,boletin_del_mes,si
+2024-11,2024,11,papa_superchola_qq,Papa superchola,quintal,30.71,boletin_del_mes,si
+2024-12,2024,12,papa_superchola_qq,Papa superchola,quintal,30.13,boletin_del_mes,si
+2025-01,2025,1,papa_superchola_qq,Papa superchola,quintal,21.3,boletin_del_mes,no
+2025-02,2025,2,papa_superchola_qq,Papa superchola,quintal,16.94,boletin_del_mes,no
+2025-03,2025,3,papa_superchola_qq,Papa superchola,quintal,12.81,boletin_del_mes,no
+2025-04,2025,4,papa_superchola_qq,Papa superchola,quintal,9.58,boletin_del_mes,no
+2025-05,2025,5,papa_superchola_qq,Papa superchola,quintal,10.02,boletin_del_mes,no
+2025-06,2025,6,papa_superchola_qq,Papa superchola,quintal,11.26,boletin_del_mes,no
+2025-07,2025,7,papa_superchola_qq,Papa superchola,quintal,15.2,boletin_del_mes,no
+2025-08,2025,8,papa_superchola_qq,Papa superchola,quintal,16.68,boletin_del_mes,no
+2025-09,2025,9,papa_superchola_qq,Papa superchola,quintal,21.91,boletin_del_mes,no
+2025-10,2025,10,papa_superchola_qq,Papa superchola,quintal,22.74,boletin_del_mes,no
+2025-11,2025,11,papa_superchola_qq,Papa superchola,quintal,24.94,boletin_del_mes,no
+2025-12,2025,12,papa_superchola_qq,Papa superchola,quintal,18.47,boletin_del_mes,no
