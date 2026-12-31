@@ -4,9 +4,10 @@ Panel interactivo sobre pesca, precios agrícolas y producción de leche en Ecua
 
 - `index.html`: el panel
 - `finca/`: herramienta «¿Cómo está mi finca?» para comparar la leche de una finca con otras de su tamaño
+- `radar/`: «Radar El Niño», qué pasó con cada pez después de los El Niño más calientes y qué vigilar en 2027
 - `video.mp4`: el video de la investigación
 - `datos/`: base de precios al productor, con su [guía](datos/LEEME.md)
 
-**Fuentes:** FAO (Global Capture Production 2026.1.0), SIPA-MAG (boletines 2018–2025), INEC (ESPAC 2025).
+**Fuentes:** FAO (Global Capture Production 2026.1.0), NOAA (temperatura del mar, región Niño 1+2), SIPA-MAG (boletines 2018–2025), INEC (ESPAC 2025).
 
 **Autor:** Cesar Elian Chacha Tapia
