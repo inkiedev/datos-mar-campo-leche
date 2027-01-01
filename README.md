@@ -5,6 +5,7 @@ Panel interactivo sobre pesca, precios agrícolas y producción de leche en Ecua
 - `index.html`: el panel
 - `finca/`: herramienta «¿Cómo está mi finca?» para comparar la leche de una finca con otras de su tamaño
 - `radar/`: «Radar El Niño», qué pasó con cada pez después de los El Niño más calientes y qué vigilar en 2027
+- `revista/`: la revista «Mar, campo y leche», para hojear en la web o descargar en [PDF](revista/mar-campo-y-leche.pdf)
 - `video.mp4`: el video de la investigación
 - `datos/`: base de precios al productor, con su [guía](datos/LEEME.md)
 
